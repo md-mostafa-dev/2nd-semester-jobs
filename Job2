@@ -1,0 +1,76 @@
+#job 2
+#Positive & Negative Number checking
+
+num = float(input("Enter a Number : "))
+if num > 0:
+    print(num,"is positive Nunber")
+elif num < 0:
+    print(num,"is negative number")
+else :
+    print(num,"is zero")
+
+#Even & Odd number checking
+
+num =float(input("Enter The Number : "))
+if (num%2==0):
+    print(num,"is Even Number")
+else :
+    print(num,"is odd Number")
+
+#Largest Number checking 
+
+a = float(input("1st number: "))
+b = float(input("2nd number: "))
+c = float(input("3rd number: "))
+
+if a >= b and a >= c:
+    print("Largest =", a)
+elif b >= c:
+    print("Largest =", b)
+else:
+    print("Largest =", c)
+
+#Triangle Area
+
+base = float(input(" Enter the base: "))
+height = float(input("Enter the Height: "))
+area = (base * height) / 2
+print("Triangle Area is :",area)
+
+#Grade calculator
+a = int(input("Enter ur subject mark(0-100):"))
+if (a>=80):
+    print("Outstanding! Congratulations on achieving an (A+)")
+elif (a>=70):
+    print("Excellent! Congratulations on achieving an (A)")
+elif (a>=60):
+    print("Nice Effort! You achieved a (B)")
+elif (a>=50):
+    print("Don't Give Up! You achieved a (C)")
+elif (a>=40):
+    print("Don't Give Up! You achieved a (D)")
+else :
+    print("Keep Believing in Yourself. This is not the end—work hard and come back stronger.")
+
+#Quadratic Equation
+import math
+
+a = float(input("1st number: "))
+b = float(input("2nd number: "))
+c = float(input("3rd number: "))
+d =(b**2) -4*a*c
+if d==0:
+        x1=x2=-b/2*a
+        print(x1)
+        print(x2)
+elif d>0:
+        x1 = -b+math.sqrt(d)/2*a
+        x2= -b-math.sqrt(d)/2*a
+        print(x1)
+        print(x2)
+else :
+        print(" root are immaginary")
+    
+#End
+       
+    
