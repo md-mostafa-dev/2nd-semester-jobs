@@ -1,0 +1,8 @@
+a = int(input("Enter first Value: "))
+b = int(input("Enter second Value: "))
+print("(a == b)? =", a == b)
+print("(a != b)? =", a != b)
+print("(a > b)? =", a > b)
+print("(a < b)? =", a < b)
+print("(a >= b)? =", a >= b)
+print("(a <= b)? =", a <= b)
